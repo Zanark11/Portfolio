@@ -1,0 +1,490 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio de Bryan Foka, étudiant en première année de Bachelor Informatique.">
+    <title>Bryan Foka | Portfolio</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <nav class="navbar container">
+            <a href="#" class="logo">BF<span>.</span></a>
+
+            <ul class="nav-links">
+                <li><a href="#about">À propos</a></li>
+                <a href="#parcours">Mon parcours</a>
+                <li><a href="#skills">Compétences</a></li>
+                <li><a href="#projects">Projets</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <a href="#contact" class="nav-button">Me contacter ↗</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- SECTION ACCUEIL -->
+        <section class="hero container">
+            <div class="hero-content">
+                <p class="eyebrow">
+                    <span class="status-dot"></span>
+                    DISPONIBLE POUR DE NOUVEAUX PROJETS
+                </p>
+
+                <h1>
+                    Bonjour, je suis<br>
+                    <span>Bryan Foka.</span>
+                </h1>
+
+                <h2>Étudiant en Bachelor Informatique</h2>
+
+                <p class="hero-description">
+                    Passionné par le développement et les nouvelles technologies.
+                    Je découvre, j'apprends et je transforme progressivement
+                    mes idées en projets concrets.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#projects" class="button button-primary">
+                        Découvrir mes projets ↗
+                    </a>
+
+                    <a href="#about" class="button button-secondary">
+                        En savoir plus
+                    </a>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <div class="visual-card">
+                    <div class="code-header">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                        <p>developer.go</p>
+                    </div>
+
+                    <div class="code-content">
+                        <p><span class="code-purple">package</span> main</p>
+                        <br>
+                        <p><span class="code-purple">func</span> <span class="code-green">AboutMe</span>() {</p>
+                        <p class="indent">Name := <span class="code-mint">"Bryan Foka"</span></p>
+                        <p class="indent">Passion := <span class="code-mint">"Development"</span></p>
+                        <p class="indent">Status := <span class="code-mint">"Learning..."</span></p>
+                        <p>}</p>
+                        <br>
+                        <p class="code-comment">// Building my future.</p>
+                        <p class="code-cursor">_</p>
+                    </div>
+                </div>
+                <div class="visual-decoration"></div>
+            </div>
+        </section>
+
+        <!-- SECTION À PROPOS -->
+        <section id="about" class="section container">
+            <div class="section-heading">
+                <p class="eyebrow">QUI SUIS-JE ?</p>
+                <h2>À propos de <span>moi.</span></h2>
+            </div>
+
+            <div class="about-card">
+                <div class="about-icon">👨‍💻</div>
+
+                <div>
+                    <h3>Un étudiant passionné par l'informatique</h3>
+
+                    <p>
+                        Je m'appelle Bryan Foka et je suis étudiant en première
+                        année de Bachelor Informatique. Passionné par le
+                        développement et les nouvelles technologies, je cherche
+                        constamment à développer mes connaissances et à relever
+                        de nouveaux défis.
+                    </p>
+
+                    <p>
+                        Ce portfolio représente mon parcours, mes apprentissages
+                        et les projets que je réalise tout au long de ma formation.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+<!-- SECTION CV GAMIFIÉ -->
+<section id="parcours" class="shinobi-profile">
+    <div class="shinobi-container">
+
+        <div class="shinobi-heading">
+            <span class="shinobi-subtitle">PLAYER PROFILE</span>
+            <h2>Mon parcours de développeur</h2>
+            <p>Chaque compétence est une nouvelle étape de mon évolution.</p>
+        </div>
+
+        <div class="shinobi-card">
+
+            <!-- PERSONNAGE -->
+            <div class="shinobi-character">
+                <img
+                    src="/static/images/sasuke-adulte.png"
+                    alt="Sasuke Uchiha adulte"
+                    class="sasuke-avatar"
+                >
+
+                <div class="character-overlay">
+                    <span class="character-label">SHINOBI PROFILE</span>
+                    <h3>BRYAN FOKA</h3>
+                    <p>ASPIRING DEVELOPER</p>
+                </div>
+            </div>
+
+            <!-- INFORMATIONS DU JOUEUR -->
+            <div class="shinobi-info">
+
+                <div class="shinobi-top">
+                    <div>
+                        <span class="shinobi-subtitle">PLAYER 01</span>
+                        <h3>Bryan Foka</h3>
+                        <p>Étudiant en première année de Bachelor Informatique</p>
+                    </div>
+
+                    <div class="shinobi-level">
+                    <span>LEVEL</span>
+                    <strong id="ninja-level">01</strong>
+                     <small id="ninja-rank">GENIN</small>
+                    </div>
+                </div>
+
+                    <div id="rank-notification" class="rank-notification">
+                    <span>⚡ RANK UP !</span>
+                    <strong id="new-rank-name">CHUNIN</strong>
+                    <p>Ton pouvoir évolue !</p>
+                    </div>
+                    
+                <!-- EXPERIENCE -->
+                <div class="chakra-section">
+                    <div class="chakra-label">
+                    <span>CHAKRA / EXPERIENCE</span>
+                    <span id="ninja-xp">0 XP</span>
+                </div>
+
+                <div class="chakra-bar">
+                <div class="chakra-progress" id="ninja-xp-progress"></div>
+                </div>
+            </div>
+
+                <!-- FORMATION -->
+                <div class="shinobi-details">
+                    <h4>FORMATION</h4>
+
+                    <div class="shinobi-detail-item">
+                        <span class="detail-icon">🎓</span>
+                        <div>
+                            <strong>Bachelor Informatique</strong>
+                            <p>Ynov Campus Bordeaux</p>
+                            <small>Première année</small>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="shinobi-footer"></div>
+
+<!-- BADGES DE REUSSITE -->
+<div class="shinobi-details achievements-section">
+
+    <h4>ACHIEVEMENTS UNLOCKED</h4>
+
+    <div class="achievement-list">
+
+        <div class="achievement-card">
+            <span class="achievement-icon">💻</span>
+            <div>
+                <strong>CODE MASTER</strong>
+                <small>Découverte de la programmation</small>
+            </div>
+        </div>
+
+        <div class="achievement-card">
+            <span class="achievement-icon">⚡</span>
+            <div>
+                <strong>GO WARRIOR</strong>
+                <small>Développement avec Go</small>
+            </div>
+        </div>
+
+        <div class="achievement-card">
+            <span class="achievement-icon">🌐</span>
+            <div>
+                <strong>WEB BUILDER</strong>
+                <small>Création de sites web</small>
+            </div>
+        </div>
+
+        <div class="achievement-card">
+            <span class="achievement-icon">🚀</span>
+            <div>
+                <strong>PROJECT CREATOR</strong>
+                <small>Réalisation de projets personnels</small>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+                <!-- COMPETENCES -->
+                <div class="shinobi-details">
+                    <h4>TECHNIQUES ACQUISES</h4>
+
+                    <div class="shinobi-skills">
+                        <span>GO</span>
+                        <span>HTML5</span>
+                        <span>CSS3</span>
+                        <span>JAVASCRIPT</span>
+                        <span>GIT</span>
+                        <span>GITHUB</span>
+                    </div>
+                </div>
+
+                <div class="shinobi-footer">
+                    <span>忍 — NEVER STOP EVOLVING</span>
+                    <span>2026</span>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</section>
+
+        <!-- SECTION COMPÉTENCES -->
+        <section id="skills" class="section section-alt">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="eyebrow">MON SAVOIR-FAIRE</p>
+                    <h2>Mes <span>compétences.</span></h2>
+                    <p>Les technologies que je découvre et que j'utilise dans mes projets.</p>
+                </div>
+
+                <div class="skills-grid">
+                    <article class="skill-card">
+                        <div class="skill-icon">⌨️</div>
+                        <h3>Go</h3>
+                        <p>Programmation et développement côté serveur.</p>
+                        <span class="skill-level">En apprentissage</span>
+                    </article>
+
+                    <article class="skill-card">
+                        <div class="skill-icon">🌐</div>
+                        <h3>HTML & CSS</h3>
+                        <p>Structure et mise en forme de pages web.</p>
+                        <span class="skill-level">En apprentissage</span>
+                    </article>
+
+                    <article class="skill-card">
+                        <div class="skill-icon">⚡</div>
+                        <h3>JavaScript</h3>
+                        <p>Découverte de l'interactivité web.</p>
+                        <span class="skill-level">En apprentissage</span>
+                    </article>
+
+                    <article class="skill-card">
+                        <div class="skill-icon">🐙</div>
+                        <h3>Git & GitHub</h3>
+                        <p>Gestion et suivi de projets informatiques.</p>
+                        <span class="skill-level">En apprentissage</span>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION PROJETS -->
+        <section id="projects" class="section container">
+            <div class="section-heading">
+                <p class="eyebrow">MES RÉALISATIONS</p>
+                <h2>Mes <span>projets.</span></h2>
+                <p>Quelques projets qui illustrent mon parcours et ma progression.</p>
+            </div>
+
+            <div class="projects-grid">
+                <article class="project-card">
+                    <div class="project-image project-image-one">
+                        <span>GO</span>
+                    </div>
+
+                    <div class="project-content">
+                        <span class="project-category">Développement</span>
+                        <h3>Push-swap</h3>
+                        <p>
+                            Projet de programmation en Go visant à trier
+                            une liste de nombres à l'aide d'instructions spécifiques.
+                        </p>
+                        <div class="project-tags">
+                            <span>Go</span>
+                            <span>Algorithmes</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-image project-image-two">
+                        <span>API</span>
+                    </div>
+
+                    <div class="project-content">
+                        <span class="project-category">Développement web</span>
+                        <h3>Site web avec API</h3>
+                        <p>
+                            Création d'un site web en Go utilisant une API
+                            pour récupérer et afficher des données.
+                        </p>
+                        <div class="project-tags">
+                            <span>Go</span>
+                            <span>API</span>
+                            <span>HTML</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-image project-image-three">
+                        <span>WEB</span>
+                    </div>
+
+                    <div class="project-content">
+                        <span class="project-category">Projet personnel</span>
+                        <h3>Portfolio personnel</h3>
+                        <p>
+                            Création d'un portfolio moderne pour présenter
+                            mon parcours, mes compétences et mes réalisations.
+                        </p>
+                        <div class="project-tags">
+                            <span>Go</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        
+<!-- SECTION CONTACT -->
+<section id="contact" class="section section-alt">
+    <div class="container contact-content">
+
+        <div class="section-heading">
+            <p class="eyebrow">RESTONS EN CONTACT</p>
+
+            <h2>
+                Un projet en tête ?
+                <br>
+                <span>Parlons-en.</span>
+            </h2>
+
+            <p>
+                Tu souhaites échanger, collaborer ou simplement discuter
+                d'informatique ? Je serai ravi d'échanger avec toi.
+            </p>
+        </div>
+
+        <form id="contact-form" class="contact-form">
+
+            <div class="form-group">
+                <label for="name">Nom complet</label>
+
+                <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    placeholder="Ton nom"
+                    maxlength="100"
+                    required
+                >
+
+                <small class="field-error" id="name-error"></small>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Adresse email</label>
+
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="exemple@email.com"
+                    maxlength="254"
+                    required
+                >
+
+                <small class="field-error" id="email-error"></small>
+            </div>
+
+            <div class="form-group">
+                <label for="subject">Sujet</label>
+
+                <input
+                    type="text"
+                    id="subject"
+                    name="subject"
+                    placeholder="Sujet de ton message"
+                    maxlength="150"
+                    required
+                >
+
+                <small class="field-error" id="subject-error"></small>
+            </div>
+
+            <div class="form-group">
+                <label for="message">Ton message</label>
+
+                <textarea
+                    id="message"
+                    name="message"
+                    rows="6"
+                    placeholder="Écris ton message ici..."
+                    maxlength="5000"
+                    required
+                ></textarea>
+
+                <small class="field-error" id="message-error"></small>
+            </div>
+
+            <!-- Champ invisible anti-spam -->
+            <div class="honeypot" aria-hidden="true">
+                <label for="website">Ne pas remplir ce champ</label>
+                <input
+                    type="text"
+                    id="website"
+                    name="website"
+                    tabindex="-1"
+                    autocomplete="off"
+                >
+            </div>
+
+            <button type="submit" class="button button-primary submit-button">
+                Envoyer mon message ↗
+            </button>
+
+            <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+
+        </form>
+
+    </div>
+</section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <a href="#" class="logo">BF<span>.</span></a>
+            <p>© 2026 Bryan Foka. Tous droits réservés.</p>
+            <a href="#top">Retour en haut ↑</a>
+        </div>
+    </footer>
+<script src="/static/js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,11 @@
+
+# Messages reçus via le formulaire de contact
+docs/messages.txt
+
+# Fichiers système macOS
+.DS_Store
+
+# Fichiers temporaires
+*.log
+*.tmp
+Prompts Portfolio.pages

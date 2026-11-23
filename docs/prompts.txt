@@ -1,0 +1,65 @@
+
+========================================
+DOCUMENTATION DES PROMPTS
+PROJET : PORTFOLIO - BRYAN FOKA
+========================================
+
+PROMPT 01 - INITIALISATION DU PROJET
+
+Agis comme un développeur web full-stack expert en Go. Initialise un projet de portfolio personnel professionnel utilisant Go comme langage côté serveur, HTML5, CSS3 et JavaScript. Organise le projet avec une architecture claire séparant les templates HTML, les fichiers CSS, JavaScript et les images. Prépare également un dossier destiné à la documentation des prompts utilisés.
+
+----------------------------------------
+
+PROMPT 02 - IDENTITÉ VISUELLE
+
+Conçois un portfolio personnel de développeur avec une identité visuelle moderne et professionnelle. Utilise exclusivement un thème sombre basé sur le bleu nuit et le vert menthe. Couleurs principales : #071522, #102A3A, #1B4252, #75F0C0 et #B6FFE1. Privilégie une interface élégante, minimaliste, avec des animations fluides, des effets de survol, une typographie moderne et une excellente lisibilité. Le design doit être responsive et adapté à un étudiant en informatique souhaitant présenter ses compétences et ses projets.
+
+----------------------------------------
+
+PROMPT 03 - PREMIÈRE VERSION DU PORTFOLIO
+
+Agis comme un développeur web full-stack expert en Go, HTML5 et CSS3. Génère le code complet d'un portfolio personnel professionnel pour Bryan Foka, étudiant en première année de Bachelor Informatique. Le portfolio doit comprendre un serveur Go utilisant html/template, une page HTML structurée avec les sections Accueil, À propos, Compétences, Projets et Contact, ainsi qu'une feuille CSS moderne. Utilise une identité visuelle sombre bleu nuit et vert menthe. Intègre une navigation, une présentation personnelle, des cartes de compétences, des cartes de projets, des boutons de navigation, des effets de survol et une première adaptation responsive pour ordinateurs, tablettes et smartphones. Fournis le code complet de chaque fichier et respecte une architecture séparant Go, HTML et CSS.
+
+----------------------------------------
+
+PROMPT 04 - INTERACTIVITÉ JAVASCRIPT
+
+Agis comme un développeur JavaScript expert. Ajoute à mon portfolio personnel les fonctionnalités interactives suivantes : un carrousel de projets avec navigation précédente et suivante, un système de filtrage des projets par catégorie, un bouton permettant de basculer entre le mode sombre et le mode clair avec mémorisation de la préférence dans localStorage, des animations d'apparition au défilement de la page avec IntersectionObserver et un compteur de visites sauvegardé dans localStorage. Le code doit être complet, fonctionnel, organisé et compatible avec la structure HTML et CSS existante. Fournis également les styles CSS nécessaires à ces fonctionnalités.
+
+----------------------------------------
+
+PROMPT 05 - FORMULAIRE DE CONTACT
+
+Agis comme un développeur full-stack expert en Go, HTML, CSS et JavaScript. Ajoute un formulaire de contact professionnel et responsive à mon portfolio. Le formulaire doit comporter quatre champs : nom complet, adresse email, sujet et message. Implémente une validation JavaScript en temps réel avec affichage des erreurs sous chaque champ. Lors de l'envoi, les données doivent être transmises au serveur Go avec une requête POST. Le serveur doit vérifier les informations reçues, contrôler les formats et longueurs des champs, puis enregistrer les messages dans un fichier texte. Affiche une confirmation en cas de réussite et un message d'erreur en cas de problème. Ajoute également une protection anti-spam simple. Respecte l'identité visuelle bleu nuit et vert menthe du portfolio et fournis le code complet des fichiers concernés.
+
+----------------------------------------
+
+PROMPT 06 - CRÉATION DU CV GAMIFIÉ
+
+Agis comme un développeur web full-stack spécialisé dans les interfaces interactives et les expériences inspirées des jeux vidéo. Transforme la section de présentation de mon parcours professionnel en un CV gamifié inspiré de Naruto Storm 4. Crée une interface rappelant un écran de sélection de personnage avec une fiche de profil ninja. Intègre un avatar de personnage, mon identité, ma formation, mes compétences informatiques et une barre d'expérience. Utilise une identité visuelle combinant le bleu nuit, le vert menthe et des touches d'orange. Le résultat doit rester professionnel, moderne, responsive et cohérent avec le reste de mon portfolio. Fournis le code HTML et CSS complet nécessaire à cette intégration.
+
+----------------------------------------
+
+----------------------------------------
+
+PROMPT 07 - SYSTÈME DE PROGRESSION NINJA
+
+Agis comme un développeur JavaScript expert. Ajoute un système de progression gamifié à mon CV inspiré de Naruto Storm 4. Calcule automatiquement les points d'expérience (XP) en fonction du nombre de compétences et de projets présents dans le portfolio. Attribue 50 XP par compétence et 100 XP par projet. Détermine automatiquement le niveau du personnage ainsi que son rang ninja selon l'expérience accumulée : GENIN à partir de 0 XP, CHUNIN à partir de 500 XP, JONIN à partir de 1500 XP et KAGE à partir de 3000 XP. Mets à jour dynamiquement la barre d'expérience, le niveau et le rang affichés dans la fiche du personnage. Ajoute également des badges de réussite pour valoriser les compétences et les projets réalisés. Fournis le code JavaScript et les modifications HTML et CSS nécessaires.
+
+----------------------------------------
+
+----------------------------------------
+
+PROMPT 08 - ANIMATIONS ET NOTIFICATIONS DE PROGRESSION
+
+Agis comme un développeur JavaScript et CSS expert en animations web. Améliore le système de progression ninja de mon portfolio en ajoutant des animations lors des changements de rang. Détecte automatiquement lorsqu'un personnage passe à un nouveau rang et affiche une notification visuelle indiquant son nouveau rang. Ajoute un effet lumineux autour de la fiche du personnage ainsi qu'une animation d'apparition pour la notification. Utilise localStorage pour mémoriser le dernier rang obtenu et éviter les notifications inutiles à chaque rechargement de la page. Respecte l'identité visuelle existante et veille à conserver une expérience fluide et responsive.
+
+----------------------------------------
+
+----------------------------------------
+
+PROMPT 09 - VÉRIFICATION ET OPTIMISATION DU PROJET
+
+Agis comme un développeur full-stack expert en Go, HTML, CSS et JavaScript. Effectue une vérification générale de mon portfolio afin d'améliorer sa fiabilité, sa qualité et son organisation. Vérifie le formatage et la qualité du code Go, la syntaxe JavaScript, la structure des fichiers ainsi que le fonctionnement des différentes fonctionnalités. Contrôle également le responsive design sur ordinateurs, tablettes et smartphones. Identifie les éventuels problèmes de sécurité, notamment concernant le formulaire de contact et les fichiers contenant des données personnelles. Propose des améliorations adaptées sans modifier inutilement les fonctionnalités existantes. Fournis des commandes permettant de vérifier la qualité du projet.
+
+----------------------------------------
