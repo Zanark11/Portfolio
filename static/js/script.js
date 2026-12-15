@@ -359,8 +359,7 @@ const competencesNinja = [
     "HTML5",
     "CSS3",
     "JavaScript",
-    "Git",
-    "GitHub"
+
 ];
 
 const projetsNinja = [
@@ -449,6 +448,8 @@ function afficherProgressionNinja() {
         rang === "JONIN" ? 1500 : 3000;
 
     const progression = rang === "KAGE"
+    ? 100
+    : totalXP === xpDebutRang
         ? 100
         : ((totalXP - xpDebutRang) / (prochainRang - xpDebutRang)) * 100;
 
