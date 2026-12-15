@@ -672,6 +672,55 @@ body.light-mode .project-tags span {
     background: #E3F2EC;
 }
 
+/* Player Profile - Mode clair */
+
+body.light-mode .shinobi-profile {
+    background: linear-gradient(135deg, #F0F8F5, #DCEFE7);
+    color: #102A3A;
+}
+
+body.light-mode .shinobi-card {
+    background: #FFFFFF;
+    border-color: rgba(8, 127, 91, 0.3);
+    box-shadow: 0 15px 50px rgba(8, 127, 91, 0.12);
+}
+
+body.light-mode .shinobi-character {
+    background: #DCEFE7;
+}
+
+body.light-mode .shinobi-heading p,
+body.light-mode .shinobi-detail-item p {
+    color: #087F5B;
+}
+
+body.light-mode .shinobi-top p,
+body.light-mode .shinobi-detail-item small,
+body.light-mode .shinobi-footer {
+    color: #536B68;
+}
+
+body.light-mode .shinobi-level,
+body.light-mode .shinobi-skills span,
+body.light-mode .achievement-card {
+    background: #E3F2EC;
+}
+
+body.light-mode .shinobi-level span,
+body.light-mode .shinobi-level small,
+body.light-mode .shinobi-skills span,
+body.light-mode .achievement-card small {
+    color: #075D45;
+}
+
+body.light-mode .chakra-bar {
+    background: #C5DCD2;
+}
+
+body.light-mode .shinobi-footer {
+    border-top-color: rgba(8, 127, 91, 0.2);
+}
+
 /* Filtres */
 
 .project-filters {
