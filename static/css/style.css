@@ -518,6 +518,10 @@ a {
     gap: 20px;
 }
 
+.footer-socials {
+    flex-shrink: 0;
+}
+
 .footer p,
 .footer-content > a:last-child {
     color: var(--text);
@@ -1400,4 +1404,49 @@ body.light-mode .project-tags span {
     50% {
         box-shadow: 0 0 35px rgba(246, 162, 58, 0.8);
     }
+}
+
+/* Footer et réseaux sociaux */
+.site-footer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 18px;
+    padding: 30px 20px;
+    text-align: center;
+}
+
+/* Icônes sociales du footer */
+.footer-socials {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    flex-shrink: 0;
+}
+
+.footer-socials a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    color: #75F0C0;
+    background: #102A3A;
+    border: 1px solid rgba(117, 240, 192, 0.3);
+    transition: 0.3s ease;
+}
+
+.footer-socials svg {
+    width: 20px;
+    height: 20px;
+}
+
+.footer-socials a:hover {
+    color: #071522;
+    background: #75F0C0;
+    transform: translateX(4px);
+    box-shadow: 0 5px 15px rgba(117, 240, 192, 0.25);
 }
